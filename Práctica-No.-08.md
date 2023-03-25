@@ -1,4 +1,9 @@
 # Práctica No. 08
 
-- Instale **Nginx** y habilite el servicios para que inicie cuando reinicie el servidor
-- Inicié el servidor **Nginx** y con el comando **curl** revise que este funcionando
+- Instale **SSH** y habilite el servicios para que inicie cuando reinicie el servidor
+- Configurelo según:
+> 1. Que no permita el acceso a el usuario **root**
+> 2. Que no permita el uso de password
+> 3. Que solamente permita el uso de llaves RSA
+> 4. Que solamente permita el acceso de un usuario específico
+- Haga pruebas
