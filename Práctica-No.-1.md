@@ -6,6 +6,6 @@
     - /tmp/linux-2
     - /tmp/linux-3
     - /tmp/linux-4
-- Creé con el editor vim un fichero que contenga tres palabras dentro de cada directorio.
+- Creé con el editor nano un fichero que contenga tres palabras dentro de cada directorio.
 - Muestre en la salida estándar el contenido de TODOS los ficheros anteriormente creados en un sólo comando.
 - Eliminar todo.
