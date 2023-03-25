@@ -1,4 +1,4 @@
-# Práctica No. 4
+# Práctica No. 04
 
 - Creé dos usuarios en el sistema llamados user_1 y user_2.
 - Creé la siguiente estructura de directorio:
