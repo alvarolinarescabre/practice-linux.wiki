@@ -1,4 +1,4 @@
-# Práctica No. 9
+# Práctica No. 09
 
 - Configure la rotación de los siguientes logs:
 > 1. /var/log/dmesg
