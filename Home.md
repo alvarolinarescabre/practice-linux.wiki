@@ -8,3 +8,4 @@
 * [Práctica No. 5](https://github.com/alvarolinarescabre/practice-linux/wiki/Pr%C3%A1ctica-No.-5)
 * [Práctica No. 6](https://github.com/alvarolinarescabre/practice-linux/wiki/Pr%C3%A1ctica-No.-6)
 * [Práctica No. 7](https://github.com/alvarolinarescabre/practice-linux/wiki/Pr%C3%A1ctica-No.-7)
+* [Práctica No. 8](https://github.com/alvarolinarescabre/practice-linux/wiki/Pr%C3%A1ctica-No.-8)
