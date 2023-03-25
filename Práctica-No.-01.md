@@ -1,4 +1,4 @@
-# Práctica No. 1
+# Práctica No. 01
 
 - Liste la estructura de directorio de la instancia.
 - Creé la siguiente estructura de directorio:
