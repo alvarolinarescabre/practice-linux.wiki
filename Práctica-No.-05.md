@@ -1,4 +1,4 @@
-# Práctica No. 5
+# Práctica No. 05
 
 - Creé una política de password en el Sistema Operativo dónde que el número de reintentos sea de 3, con un mñinimo de 8 caracteres y que un histórico de 5:
 
