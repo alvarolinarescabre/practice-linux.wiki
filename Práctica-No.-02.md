@@ -1,4 +1,4 @@
-# Práctica No. 2
+# Práctica No. 02
 
 - Agregue dos discos duros de 8GB cada uno.
 - Creé una sistema LV de 12GB, con formato ext4 y que se monte automáticamente en **/mnt/lvm/** cuando reinicie la instancia.
