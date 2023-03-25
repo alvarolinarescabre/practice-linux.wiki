@@ -1,4 +1,4 @@
-# Práctica No. 6
+# Práctica No. 06
 
 - Con los comandos: du, df, uptime, free, lsof, netstat y ps obtenga lo siguiente y guardelo en un fichero llamado **system_report.txt**:
 > 1. Tamaño total del disco duro principal
