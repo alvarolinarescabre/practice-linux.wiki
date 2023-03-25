@@ -1,4 +1,4 @@
-# Prácticas de Linux del Master de MMC CICE
+# Prácticas de Linux
 
 
 * [Práctica No. 1](https://github.com/alvarolinarescabre/cice-linux/wiki/Pr%C3%A1ctica-No.-1)
