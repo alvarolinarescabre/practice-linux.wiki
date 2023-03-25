@@ -1,4 +1,4 @@
-# Práctica No. 6
+# Práctica No. 7
 
 - Creé los siguientes delegación de privilegio con sudo a un usuario:
 
